@@ -1,0 +1,33 @@
+<svg width="736" height="450" viewBox="0 0 736 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_1_573)">
+<path d="M719.31 -0.172852H-181.993" stroke="white" stroke-width="0.819898"/>
+<path d="M719.31 64.2061H-181.993" stroke="white" stroke-width="0.819898"/>
+<path d="M719.31 128.585H-181.993" stroke="white" stroke-width="0.819898"/>
+<path d="M719.31 192.963H-181.993" stroke="white" stroke-width="0.819898"/>
+<path d="M719.31 257.342H-181.993" stroke="white" stroke-width="0.819898"/>
+<path d="M719.31 321.721H-181.993" stroke="white" stroke-width="0.819898"/>
+<path d="M719.31 386.1H-181.993" stroke="white" stroke-width="0.819898"/>
+<path d="M11.1434 -193.309L11.1435 707.994" stroke="white" stroke-width="0.819898"/>
+<path d="M75.522 -193.309L75.522 707.994" stroke="white" stroke-width="0.819898"/>
+<path d="M139.9 -193.309L139.9 707.994" stroke="white" stroke-width="0.819898"/>
+<path d="M204.279 -193.309L204.279 707.994" stroke="white" stroke-width="0.819898"/>
+<path d="M268.658 -193.309L268.658 707.994" stroke="white" stroke-width="0.819898"/>
+<path d="M333.037 -193.309L333.037 707.994" stroke="white" stroke-width="0.819898"/>
+<path d="M397.416 -193.309L397.416 707.994" stroke="white" stroke-width="0.819898"/>
+<path d="M461.795 -193.309L461.795 707.993" stroke="white" stroke-width="0.819898"/>
+<path d="M526.173 -193.309L526.173 707.993" stroke="white" stroke-width="0.819898"/>
+<path d="M590.553 -193.309L590.553 707.993" stroke="white" stroke-width="0.819898"/>
+<path d="M654.931 -193.309L654.931 707.994" stroke="white" stroke-width="0.819898"/>
+<path d="M719.31 -193.309L719.31 707.993" stroke="white" stroke-width="0.819898"/>
+<rect width="934.684" height="934.684" transform="matrix(-1 0 0 1 736 -210)" fill="url(#paint0_radial_1_573)"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_1_573" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(467.342 467.342) rotate(90) scale(467.342)">
+<stop stop-opacity="0.8"/>
+<stop offset="0.924309"/>
+</radialGradient>
+<clipPath id="clip0_1_573">
+<rect width="736" height="450" fill="white" transform="matrix(-1 0 0 1 736 0)"/>
+</clipPath>
+</defs>
+</svg>

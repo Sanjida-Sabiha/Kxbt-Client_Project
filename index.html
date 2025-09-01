@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kxbt</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="xl:w-[1440px] w-full mx-auto">
+    <!-- Header Area Start Here -->
+    <header>
+        <div class="container">
+            <div class="flex justify-between items-center mt-[25px]">
+                <a href="index.html">
+                    <img src="assets/img/logo.svg" alt="">
+                </a>
+                <div class="md:block hidden">
+                    <div class="flex items-center gap-8">
+                        <h4 class="font-Inter font-medium text-sm leading-4 text-primaryColor"><a href="#" onclick="event.preventDefault()" >Enter App</a></h4>
+                        <a href="#" onclick="event.preventDefault()"  class="inline-block font-Inter font-medium text-sm leading-4 text-white bg-primaryColor py-[18px] px-6 rounded-R_32  hover:bg-[#49494E] hover:transition hover:ease-in-out hover:duration-500 transition ease-in-out duration-500">Connect Wallet</a>
+                    </div>
+                </div>
+                <!-- Menu button for mobile -->
+                <div class="flex items-center md:hidden sm:block">
+                    <button id="mobileMenuButton" class="focus:outline-none">
+                        <svg id="menuIcon" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="black">
+                            <path id="menuOpenIcon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                            <path id="menuCloseIcon" class="hidden" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="border-b border-b-gray-50 hidden rounded mx-5 mt-2 transition-height transition-all duration-1000 ease-in-out overflow-hidden absolute inset-x-0 top-16 z-20 bg-secondaryColor">
+                <div class="py-10">
+                    <div class="flex items-center justify-center gap-8">
+                        <h4 class="font-Inter font-medium text-sm leading-4 text-primaryColor"><a href="#" onclick="event.preventDefault()" >Enter App</a></h4>
+                        <a href="#" onclick="event.preventDefault()"  class="inline-block font-Inter font-medium text-sm leading-4 text-white bg-primaryColor py-[18px] px-6 rounded-R_32  hover:bg-[#49494E] hover:transition hover:ease-in-out hover:duration-500 transition ease-in-out duration-500">Connect Wallet</a>
+                    </div>
+                </div>
+            </div>
+            <div class="md:mt-32 mt-10 text-center lg:w-817 w-full mx-auto">
+                <h1 class="font-Gilroy font-bold md:text-70xl text-44xl leading-54 md:leading-80 text-primaryColor">Seamlessly Swap Crypto to INR with kXBT</h1>
+                <p class="md:w-560 w-full mx-auto font-Gilroy font-normal text-primaryColor md:text-lg text-base leading-7 md:leading-8 md:pt-10 pt-4">Convert USDC, USDT, and other crypto assets to Indian Rupees instantly and securely. Experience the power of our super offramp and Superchain technology.</p>
+                <div class="md:mt-[60px] mt-8 flex md:flex-row flex-col items-start gap-[18px] md:w-474 w-full mx-auto">
+                    <a href="#" onclick="event.preventDefault()"  class="flex items-center justify-center gap-2 bg-primaryColor py-[18px] px-7 rounded-R_32 md:w-auto w-full hover:bg-[#49494E] hover:transition hover:ease-in-out hover:duration-500 transition ease-in-out duration-500">
+                        <span class="font-Gilroy font-semibold text-lg leading-6 text-secondaryColor">GET STARTED</span>
+                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M2 9H16" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M10.3125 3.3125L16 9L10.3125 14.6875" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>  
+                    </a>
+                    <a href="#" onclick="event.preventDefault()"  class="flex items-center gap-2 bg-btnBg py-[18px] px-7 rounded-R_32 md:w-auto w-full justify-center hover:bg-[#D6FB60] hover:transition hover:ease-in-out hover:duration-500 transition ease-in-out duration-500">
+                        <span class="font-Gilroy font-semibold text-lg leading-6 text-primaryColor">Download Wallet</span>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M4.00008 16.5623V19.5571H20.0001V16.5623" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M12.0003 2.56204V15.8955" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M17.4171 10.4788L12.0004 15.8955L6.58366 10.4788" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- Header Area End Here -->
+
+    <!-- Features Area Start Here -->
+    <section class="lg:mt-[120px] mt-16 xl:w-[1440px] w-auto mx-auto bg-cover bg-center bg-no-repeat" style="background-image: url('assets/img/banner.png');">
+        <div class="container">
+            <div class="md:py-[90px] py-10">
+                <h2 class="font-Gilroy font-extrabold md:text-70xl text-40xl leading-50 md:leading-80 text-secondaryColor text-center">Our Key Features</h2>
+                <div class="grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-8 md:mt-[70px] mt-8">
+                    <div class="bg-cardBg py-[35px] px-4 md:px-[30px] rounded-R_20 text-center">
+                        <div class="mx-auto bg-backBg p-[10px] rounded-full w-[74px] h-[74px] flex items-center justify-center">
+                            <img src="assets/img/icon/swap.svg" alt="">
+                        </div>
+                        <h4 class="font-Gilroy font-bold text-24xl leading-34 text-secondaryColor md:pt-[30px] pt-4">Instant Swaps</h4>
+                        <p class="font-Gilroy text-base leading-7 font-normal text-secondaryColor pt-3 text-opacity-80">Trade USDC, USDT, and more with lightning-fast transactions.</p>
+                    </div>
+
+                    <div class="bg-cardBg py-[35px] px-4 md:px-[30px] rounded-R_20 text-center">
+                        <div class="mx-auto bg-backBg p-[10px] rounded-full w-[74px] h-[74px] flex items-center justify-center">
+                            <img src="assets/img/icon/offramp.svg" alt="">
+                        </div>
+                        <h4 class="font-Gilroy font-bold text-24xl leading-34 text-secondaryColor md:pt-[30px] pt-4">Super Offramp</h4>
+                        <p class="font-Gilroy text-base leading-7 font-normal text-secondaryColor pt-3 text-opacity-80">Receive Indian Rupees directly into your bank account seamlessly.</p>
+                    </div>
+
+                    <div class="bg-cardBg py-[35px] px-4 md:px-[30px] rounded-R_20 text-center md:row-span-2 relative">
+                        <div class="mx-auto bg-backBg p-[10px] rounded-full w-[74px] h-[74px] flex items-center justify-center">
+                            <img src="assets/img/icon/millions.svg" alt="">
+                        </div>
+                        <h4 class="font-Gilroy font-bold text-24xl leading-34 text-secondaryColor md:pt-[30px] pt-4">Trusted by Millions</h4>
+                        <p class="font-Gilroy text-base leading-7 font-normal text-secondaryColor pt-3 text-opacity-80">Join over 5 million worldwide customers and benefit from our robust platform handling 100 million+ transactions annually.</p>
+                        <a href="#" onclick="event.preventDefault()"  class="md:mt-9 mt-4 md:inline-block block bg-btnBg py-[18px] px-7 rounded-R_32 font-Gilroy font-semibold text-lg leading-6 text-primaryColor hover:bg-[#D6FB60] hover:transition hover:ease-in-out hover:duration-500 transition ease-in-out duration-500">Get Started</a>
+                        <div class="absolute right-0 bottom-0">
+                            <img class="rounded-br-R_20" src="assets/img/ellipse-1.svg" alt="">
+                        </div>
+                        <div class="absolute right-0 bottom-0">
+                            <img class="rounded-br-R_20" src="assets/img/ellipse-2.svg" alt="">
+                        </div>
+                    </div>
+
+                    <div class="bg-cardBg py-[35px] px-4 md:px-[30px] rounded-R_20 text-center">
+                        <div class="mx-auto bg-backBg p-[10px] rounded-full w-[74px] h-[74px] flex items-center justify-center">
+                            <img src="assets/img/icon/built.svg" alt="">
+                        </div>
+                        <h4 class="font-Gilroy font-bold text-24xl leading-34 text-secondaryColor md:pt-[30px] pt-4">Built on Superchain</h4>
+                        <p class="font-Gilroy text-base leading-7 font-normal text-secondaryColor pt-3 text-opacity-80">Experience unparalleled security and trust with our Superchain technology.</p>
+                    </div>
+
+                    <div class="bg-cardBg py-[35px] px-4 md:px-[30px] rounded-R_20 text-center">
+                        <div class="mx-auto bg-backBg p-[10px] rounded-full w-[74px] h-[74px] flex items-center justify-center">
+                            <img src="assets/img/icon/wallet.svg" alt="">
+                        </div>
+                        <h4 class="font-Gilroy font-bold text-24xl leading-34 text-secondaryColor md:pt-[30px] pt-4">User-Friendly Wallet</h4>
+                        <p class="font-Gilroy text-base leading-7 font-normal text-secondaryColor pt-3 text-opacity-80">Manage your assets with our intuitive </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Features Area End Here -->
+
+    <!-- About Area Start Here -->
+    <section class="lg:mt-[90px] mt-10">
+        <div class="container">
+            <h2 class="font-Gilroy font-extrabold md:text-70xl text-40xl leading-50 md:leading-80 text-primaryColor text-center">About Us</h2>
+            <div class="grid md:grid-cols-2 grid-cols-1 gap-8 md:mt-[70px] mt-8">
+                <div class="group bg-pinkBg lg:pt-[70px] pt-[38px] pb-[38px] lg:px-12 px-6 rounded-R_20 relative z-40">
+                    <h4 class="text-primaryColor lg:text-44xl text-[34px] leading-42 lg:leading-58 font-Gilroy font-bold">Mission Statement</h4>
+                    <p class="text-primaryColor font-Gilroy font-normal lg:text-lg text-base leading-7 lg:leading-8 lg:pt-6 pt-4">At kXBT, our mission is to bridge the gap between digital assets and traditional finance globally. We strive to provide a secure, efficient, and user-friendly platform that empowers individuals to seamlessly convert their crypto holdings into Indian Rupees.</p>
+                    <div class="overflow-hidden">
+                        <img class="w-full transition ease-in-out duration-700 group-hover:transition group-hover:ease-in-out group-hover:duration-700 group-hover:scale-105" src="assets/img/mission.png" alt="">
+                    </div>
+                    <div class="absolute w-full h-full top-0 right-0 bg-right-top bg-no-repeat -z-10 rounded-R_20" style="background-image: url('assets/img/card-bg.svg');"></div>
+                </div>
+
+                <div class="group bg-lavendarBg lg:pt-[70px] pt-[38px] pb-[38px] lg:px-12 px-6 rounded-R_20 relative z-40">
+                    <h4 class="text-primaryColor lg:text-44xl text-[34px] leading-42 lg:leading-58 font-Gilroy font-bold">Our Vision</h4>
+                    <p class="text-primaryColor font-Gilroy font-normal lg:text-lg text-base leading-7 lg:leading-8 lg:pt-6 pt-4">To be the leading Web3 dex platform worldwide, connecting the digital and financial worlds with unmatched trust and efficiency.</p>
+                    <div class="overflow-hidden">
+                        <img class="md:mt-[68px] mt-10 w-full transition ease-in-out duration-700 group-hover:transition group-hover:ease-in-out group-hover:duration-700 group-hover:scale-105" src="assets/img/vision.png" alt="">
+                    </div>
+                    <div class="absolute w-full h-full top-0 right-0 bg-right-top bg-no-repeat -z-10 rounded-R_20" style="background-image: url('assets/img/card-bg_2.svg');"></div>
+                </div>
+            </div>    
+        </div>
+    </section>
+    <!-- About Area End Here -->
+
+    <!-- Story Area Start Here -->
+    <section class="lg:mt-[90px] mt-10 xl:w-[1440px] w-auto mx-auto bg-cover bg-center bg-no-repeat" style="background-image: url('assets/img/banner.png');">
+        <div class="container">
+            <div class="lg:py-[91px] py-10 flex lg:flex-row flex-col-reverse justify-between lg:gap-[100px] gap-10 lg:items-start">
+                <div class="lg:w-560 w-full">
+                    <h2 class="font-Gilroy font-extrabold md:text-70xl text-40xl leading-50 md:leading-80 text-secondaryColor">Our Story</h2>
+                    <p class="font-Gilroy font-normal text-lg leading-8 text-secondaryColor pt-6 opacity-80">Founded in [Year], kXBT was created to address the challenges faced by crypto users in converting their digital assets to INR. Leveraging the power of Superchain, we built a platform that ensures security, transparency, and ease of use for users around the globe.</p>
+                    <div class="mt-8">
+                        <h4 class="font-Gilroy font-bold text-24xl leading-34 text-secondaryColor">Milestones and Achievements</h4>
+                        <hr class="border border-secondaryColor border-opacity-30 my-6"/>
+                        <ul class="list-disc ml-5">
+                            <li class="font-Gilroy font-semibold text-lg leading-6 tracking-[-2%] text-secondaryColor">5 Million Customers Served</li>
+                        </ul>
+                        <p class="pl-5 font-Gilroy font-normal text-lg leading-8 text-secondaryColor pt-3 opacity-80">Trusted by over 5 million users worldwide, kXBT has established itself as a reliable platform for crypto-to-INR conversions.</p>
+                        
+                        <hr class="border border-secondaryColor border-opacity-30 my-6"/>
+                        <ul class="list-disc ml-5">
+                            <li class="font-Gilroy font-semibold text-lg leading-6 tracking-[-2%] text-secondaryColor">100 Million+ Annual Volume</li>
+                        </ul>
+                        <p class="pl-5 font-Gilroy font-normal text-lg leading-8 text-secondaryColor pt-3 opacity-80">Processing more than 100 million transactions each year, kXBT ensures high liquidity and efficient service for all users.</p>
+                    </div>
+                </div>
+                <div class="lg:w-auto w-full group">
+                    <div class="overflow-hidden bg-[#E7E7FD] rounded-R_20">
+                        <img class="w-full transition ease-in-out duration-700 group-hover:transition group-hover:ease-in-out group-hover:duration-700 group-hover:scale-105" src="assets/img/globe.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Story Area End Here -->
+
+    <!-- Partners Area Start Here -->
+    <section class="bg-lavendarBg xl:w-[1440px] w-auto mx-auto ">
+        <div class="container">
+            <div class="lg:py-[100px] py-10">
+                <h2 class="font-Gilroy font-extrabold md:text-70xl text-40xl leading-50 md:leading-80 text-primaryColor text-center">Our Partners</h2>
+                <div class="grid md:grid-cols-2 grid-cols-1 lg:gap-8 gap-7 lg:mt-[70px] mt-10">
+                    <div class="bg-secondaryColor md:p-8 p-4 rounded-R_20">
+                        <svg width="60" height="28" viewBox="0 0 60 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M58.9854 17.0395L42.9442 1.40968C42.8071 1.27258 42.8071 1.27258 42.67 1.13548C41.436 0.175749 39.9279 0.0386424 38.5569 0.587059C38.1455 0.724163 37.7342 0.998369 37.46 1.40968L33.7582 4.83728L30.0564 8.5391L39.1053 17.4509C39.3795 17.7251 39.7908 18.1364 40.3392 18.6848C41.5731 20.0558 43.4926 22.1124 45.4121 23.7577C46.2347 24.4432 46.7831 24.9916 47.4686 25.54L47.8799 25.9513C48.1541 26.0884 48.4283 26.3626 48.8397 26.3626C49.5252 26.4997 50.2107 26.6368 50.8962 26.6368C52.1302 26.6368 53.227 26.4997 54.4609 26.0884L55.2835 25.8142C55.5578 25.54 55.832 25.4029 56.1062 25.1287C57.3401 24.0319 58.7111 22.6608 58.7111 22.6608C60.0822 21.1527 60.6306 18.6848 58.9854 17.0395Z" fill="#B8B9F5"/>
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M50.7592 26.6368C51.9932 26.6368 53.09 26.4997 54.3239 26.0884L55.2837 25.8142L54.461 26.3626L54.3239 26.4997L54.1868 26.6368L53.7755 26.7739L53.5013 26.911C52.5416 27.4595 51.4448 27.7337 50.3479 27.7337H49.7995H37.8715H7.98276H7.70855C7.02303 27.7337 6.47462 27.4595 5.9262 27.0482L1.40177 22.6608C0.0307252 21.2898 -0.654795 19.0961 0.85335 17.3138C0.85335 17.3138 0.853351 17.1767 0.990455 17.1767L17.1687 1.40968C17.3058 1.27258 17.58 1.13548 17.7172 0.998376C19.2253 0.175751 21.1448 0.312849 22.6529 1.40968L22.79 1.54679L26.6289 5.3857L27.3144 6.07122L30.1936 8.8133L39.2425 17.588C39.5167 17.8622 39.928 18.2735 40.3393 18.8219C40.6135 19.0961 41.0248 19.5074 41.4362 19.9187C42.533 21.1527 44.0411 22.5237 45.4122 23.8948C46.0977 24.5803 46.7832 25.1287 47.4687 25.6771L47.8801 26.0884C48.1543 26.3626 48.4285 26.4997 48.8398 26.6368C49.3882 26.4997 50.0737 26.6368 50.7592 26.6368ZM17.7172 11.2812C17.58 11.4183 17.58 11.5554 17.58 11.6925C17.58 11.8296 17.58 11.9667 17.7172 12.1038L20.185 14.4346C20.3221 14.5717 20.4592 14.5717 20.5963 14.5717C20.7334 14.5717 20.8705 14.4346 21.0077 14.2975L21.419 13.8862L21.5561 13.7491L22.2416 13.0635L22.3787 12.9264L23.0642 12.378C23.2013 12.2409 23.2013 12.1038 23.2013 11.9667C23.2013 11.8296 23.2013 11.6925 23.0642 11.5554L20.5963 9.36172C20.4592 9.22462 20.4592 9.22462 20.3221 9.22462H20.185C20.0479 9.22462 19.9108 9.22462 19.7737 9.36172L17.7172 11.2812Z" fill="#8485F3"/>
+                        </svg>
+                        <h4 class="pt-5 font-bold md:text-24xl text-22xl leading-34 font-Gilroy text-primaryColor">Profee</h4>
+                        <p class="font-Gilroy font-normal text-base leading-7 pt-3 text-primaryColor text-opacity-80">Focused on the European market, Profee offers international money transfer services with competitive rates and a user-friendly platform.</p>
+                    </div>
+
+                    <div class="bg-secondaryColor md:p-8 p-4 rounded-R_20">
+                        <img src="assets/img/partners/partner-2.svg" alt="">
+                        <h4 class="pt-5 font-bold md:text-24xl text-22xl leading-34 font-Gilroy text-primaryColor">RemitBee</h4>
+                        <p class="font-Gilroy font-normal text-base leading-7 pt-3 text-primaryColor text-opacity-80">Specializing in money transfers from Canada, RemitBee offers services to various countries with transparent fees and favorable exchange rates.</p>
+                    </div>
+
+                    <div class="bg-secondaryColor md:p-8 p-4 rounded-R_20">
+                        <img src="assets/img/partners/partner-3.svg" alt="">
+                        <h4 class="pt-5 font-bold md:text-24xl text-22xl leading-34 font-Gilroy text-primaryColor">Send Payments</h4>
+                        <p class="font-Gilroy font-normal text-base leading-7 pt-3 text-primaryColor text-opacity-80">An Australian-based company catering to remittance needs in Australasia, providing efficient and cost-effective money transfer solutions.</p>
+                    </div>
+
+                    <div class="bg-secondaryColor md:p-8 p-4 rounded-R_20">
+                        <img src="assets/img/partners/partner-4.svg" alt="">
+                        <h4 class="pt-5 font-bold md:text-24xl text-22xl leading-34 font-Gilroy text-primaryColor">CurrencyFair</h4>
+                        <p class="font-Gilroy font-normal text-base leading-7 pt-3 text-primaryColor text-opacity-80">A peer-to-peer money transfer service that allows users to exchange currencies at competitive rates, operating in multiple countries including those in the EU, Australia, Canada, and the UK.</p>
+                    </div>
+
+                    <div class="bg-secondaryColor md:p-8 p-4 rounded-R_20">
+                        <img src="assets/img/partners/partner-5.svg" alt="">
+                        <h4 class="pt-5 font-bold md:text-24xl text-22xl leading-34 font-Gilroy text-primaryColor">OrbitRemit</h4>
+                        <p class="font-Gilroy font-normal text-base leading-7 pt-3 text-primaryColor text-opacity-80">Provides international money transfer services with a focus on speed and low fees, serving customers in countries including the UK, Australia, and New Zealand.</p>
+                    </div>
+
+                    <div class="bg-secondaryColor md:p-8 p-4 rounded-R_20">
+                        <img src="assets/img/partners/partner-6.svg" alt="">
+                        <h4 class="pt-5 font-bold md:text-24xl text-22xl leading-34 font-Gilroy text-primaryColor">FlashFX</h4>
+                        <p class="font-Gilroy font-normal text-base leading-7 pt-3 text-primaryColor text-opacity-80">An Australian-based company utilizing blockchain technology to offer fast and secure international money transfers, primarily serving the Australian market but expanding services to other regions.</p>
+                    </div>
+
+                    <div class="bg-secondaryColor md:p-8 p-4 rounded-R_20">
+                        <img src="assets/img/partners/partner-7.svg" alt="">
+                        <h4 class="pt-5 font-bold md:text-24xl text-22xl leading-34 font-Gilroy text-primaryColor">TransferGo</h4>
+                        <p class="font-Gilroy font-normal text-base leading-7 pt-3 text-primaryColor text-opacity-80">A UK-based remittance company that offers international money transfers with low fees and fast delivery times, serving customers across Europe and other regions.</p>
+                    </div>
+
+                    <div class="bg-secondaryColor md:p-8 p-4 rounded-R_20">
+                        <img src="assets/img/partners/partner-8.svg" alt="">
+                        <h4 class="pt-5 font-bold md:text-24xl text-22xl leading-34 font-Gilroy text-primaryColor">Azimo</h4>
+                        <p class="font-Gilroy font-normal text-base leading-7 pt-3 text-primaryColor text-opacity-80">Although recently acquired by Papaya Global and having shifted its business model, Azimo was known for providing international money transfer services across Europe, the UK, and other regions</p>
+                    </div>
+
+                    <div class="bg-secondaryColor md:p-8 p-4 rounded-R_20">
+                        <img src="assets/img/partners/partner-9.svg" alt="">
+                        <h4 class="pt-5 font-bold md:text-24xl text-22xl leading-34 font-Gilroy text-primaryColor">Moneyfirst</h4>
+                        <p class="font-Gilroy font-normal text-base leading-7 pt-3 text-primaryColor text-opacity-80">A UK-based remittance company that offers international money transfers with low fees and fast delivery times, serving customers across Europe and other regions.</p>
+                    </div>
+
+                    <div class="bg-secondaryColor md:p-8 p-4 rounded-R_20">
+                        <img src="assets/img/partners/partner-10.svg" alt="">
+                        <h4 class="pt-5 font-bold md:text-24xl text-22xl leading-34 font-Gilroy text-primaryColor">Paypenny</h4>
+                        <p class="font-Gilroy font-normal text-base leading-7 pt-3 text-primaryColor text-opacity-80">Although recently acquired by Papaya Global and having shifted its business model, Azimo was known for providing international money transfer services across Europe, the UK, and other regions</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Partners Area End Here -->
+
+    <!-- Works Area Start Here -->
+    <section class="lg:my-[100px] my-10">
+        <div class="container">
+            <div>
+                <h2 class="font-Gilroy font-extrabold md:text-70xl text-40xl leading-50 md:leading-80 text-primaryColor text-center">How It Works</h2>
+                <div class="grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 lg:gap-[35px] gap-7 lg:mt-[70px] mt-10">
+                    <div>
+                        <div class="overflow-hidden group bg-[#F2F2FC] rounded-R_20">
+                            <img class="w-full transition ease-in-out duration-700 group-hover:transition group-hover:ease-in-out group-hover:duration-700 group-hover:scale-105" src="assets/img/works/works-1.png" alt="">
+                        </div>
+                        <h4 class="text-center md:pt-10 pt-4 font-bold md:text-24xl text-22xl leading-34 font-Gilroy text-primaryColor">Connect your Web3 Wallet</h4>
+                        <p class="text-center font-Gilroy font-normal text-base leading-7 pt-4 text-primaryColor text-opacity-80">Get started by linking your Web3 wallet with our platform</p>
+                    </div>
+
+                    <div>
+                        <div class="overflow-hidden group bg-[#FEF1C4] rounded-R_20">
+                            <img class="w-full transition ease-in-out duration-700 group-hover:transition group-hover:ease-in-out group-hover:duration-700 group-hover:scale-105" src="assets/img/works/works-2.png" alt="">
+                        </div>
+                        <h4 class="text-center md:pt-10 pt-4 font-bold md:text-24xl text-22xl leading-34 font-Gilroy text-primaryColor">Exchange & Pay Securely</h4>
+                        <p class="text-center font-Gilroy font-normal text-base leading-7 pt-4 text-primaryColor text-opacity-80">Make payments using our trusted local payment collection partners in the UK, EU, AUS, and CANADA
+                            Exchange your local currency into INR seamlessly via USDC or USDT stablecoins.</p>
+                    </div>
+
+                    <div>
+                        <div class="overflow-hidden group bg-[#DEEFD1] rounded-R_20">
+                            <img class="w-full transition ease-in-out duration-700 group-hover:transition group-hover:ease-in-out group-hover:duration-700 group-hover:scale-105" src="assets/img/works/works-3.png" alt="">
+                        </div>
+                        <h4 class="text-center md:pt-10 pt-4 font-bold md:text-24xl text-22xl leading-34 font-Gilroy text-primaryColor">Withdraw or Send INR Globally</h4>
+                        <p class="text-center font-Gilroy font-normal text-base leading-7 pt-4 text-primaryColor text-opacity-80">Alternatively, send INR to beneficiaries in India securely through our P2P order book</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Works Area End Here -->
+
+    <!-- Technology Area Start Here -->
+    <section class="bg-pinkBg xl:w-[1440px] w-auto mx-auto ">
+        <div class="container">
+            <div class="lg:py-[90px] py-10">
+                <h2 class="font-Gilroy font-extrabold md:text-70xl text-40xl leading-50 md:leading-80 text-primaryColor text-center">Technology</h2>
+                <div class="grid md:grid-cols-2 grid-cols-1 gap-8 md:mt-[70px] mt-8">
+                    <div class="bg-secondaryColor md:p-12 p-6 rounded-R_20 relative z-40">
+                        <h4 class="text-primaryColor font-Gilroy font-bold text-24xl leading-34">Superchain Integration</h4>
+                        <p class="font-Gilroy font-normal text-base leading-7 pt-3 text-opacity-80 text-primaryColor">kXBT is built on Superchain, a state-of-the-art blockchain layer that ensures every transaction is secure, transparent, and immutable. Our integration with Superchain guarantees that your swaps are executed with the highest level of trust and reliability.</p>
+                        <div class="absolute w-full h-full top-0 right-0 bg-right-top bg-no-repeat -z-10 rounded-R_20" style="background-image: url('assets/img/card-bg_3.png');"></div>
+                    </div>
+
+                    <div class="bg-secondaryColor md:p-12 p-6 rounded-R_20 relative z-40">
+                        <h4 class="text-primaryColor font-Gilroy font-bold text-24xl leading-34">Smart Contracts</h4>
+                        <p class="font-Gilroy font-normal text-base leading-7 pt-3 text-opacity-80 text-primaryColor">Our smart contracts automate the swapping process, minimizing risks and ensuring that your assets are exchanged seamlessly without intermediaries.</p>
+                        <div class="absolute w-full h-full top-0 right-0 bg-right-top bg-no-repeat -z-10 rounded-R_20" style="background-image: url('assets/img/card-bg_3.png');"></div>
+                    </div>
+
+                    <div class="bg-secondaryColor md:p-12 p-6 rounded-R_20 relative z-40">
+                        <h4 class="text-primaryColor font-Gilroy font-bold text-24xl leading-34">Security Protocols</h4>
+                        <p class="font-Gilroy font-normal text-base leading-7 pt-3 text-opacity-80 text-primaryColor">We prioritize your security with state-of-the-art encryption, regular security audits, and multi-factor authentication to protect your assets and personal information.</p>
+                        <div class="absolute w-full h-full top-0 right-0 bg-right-top bg-no-repeat -z-10 rounded-R_20" style="background-image: url('assets/img/card-bg_3.png');"></div>
+                    </div>
+
+                    <div class="bg-secondaryColor md:p-12 p-6 rounded-R_20 relative z-40">
+                        <h4 class="text-primaryColor font-Gilroy font-bold text-24xl leading-34">Scalability</h4>
+                        <p class="font-Gilroy font-normal text-base leading-7 pt-3 text-opacity-80 text-primaryColor">Designed to handle high transaction volumes, kXBT ensures smooth and efficient operations even during peak times, supporting our 100 million+ annual processed volume.</p>
+                        <div class="absolute w-full h-full top-0 right-0 bg-right-top bg-no-repeat -z-10 rounded-R_20" style="background-image: url('assets/img/card-bg_3.png');"></div>
+                    </div>
+                </div>
+                <div class="md:w-[200px] w-full mx-auto md:mt-[70px] mt-8">
+                    <a href="#" onclick="event.preventDefault()"  class="flex items-center justify-center gap-2 bg-btnBg py-[18px] px-7 rounded-R_32 hover:bg-[#D6FB60] hover:transition hover:ease-in-out hover:duration-500 transition ease-in-out duration-500">
+                        <span class="font-Gilroy font-semibold text-lg leading-6 text-primaryColor">GET STARTED</span>
+                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M2 9H16" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M10.3125 3.3125L16 9L10.3125 14.6875" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>  
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Technology Area End Here -->
+
+    <!-- Choose Area Start Here -->
+    <section class="lg:mt-[110px] mt-10">
+        <div class="container">
+            <div>
+                <h2 class="font-Gilroy font-extrabold md:text-70xl text-40xl leading-50 md:leading-80 text-primaryColor text-center">Why Choose Us?</h2>
+                <div class="grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 lg:gap-[50px] gap-8 lg:mt-[70px] mt-10">
+                    <div>
+                        <img class="mx-auto" src="assets/img/fast.png" alt="">
+                        <h4 class="text-center md:pt-10 pt-4 font-bold md:text-24xl text-22xl leading-34 font-Gilroy text-primaryColor">Simple, Secure, and Fast</h4>
+                        <p class="text-center font-Gilroy font-normal text-base leading-7 pt-4 text-primaryColor text-opacity-80">Enjoy hassle-free transactions in just a few steps.</p>
+                    </div>
+
+                    <div>
+                        <img class="mx-auto" src="assets/img/user.png" alt="">
+                        <h4 class="text-center md:pt-10 pt-4 font-bold md:text-24xl text-22xl leading-34 font-Gilroy text-primaryColor">Zero Disputes</h4>
+                        <p class="text-center font-Gilroy font-normal text-base leading-7 pt-4 text-primaryColor text-opacity-80">A proven record of reliability with over 5 million users since 2021 and not a single transaction dispute reported.</p>
+                    </div>
+
+                    <div>
+                        <img class="mx-auto" src="assets/img/sell.png" alt="">
+                        <h4 class="text-center md:pt-10 pt-4 font-bold md:text-24xl text-22xl leading-34 font-Gilroy text-primaryColor">Sell Locally, Withdraw Globally</h4>
+                        <p class="text-center font-Gilroy font-normal text-base leading-7 pt-4 text-primaryColor text-opacity-80">Leverage USDC or USDT stablecoins for seamless cross-border convenience.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Choose Area End Here -->
+
+    <!-- Services Area Start Here -->
+    <section class="lg:mt-[132px] mt-10">
+        <div class="container">
+            <h2 class="font-Gilroy font-extrabold md:text-70xl text-40xl leading-50 md:leading-80 text-primaryColor text-center">Our Services</h2>
+            <div class="z-40 relative">
+                
+                <div class="flex lg:flex-row flex-col justify-between lg:items-center lg:gap-[206px] gap-10 lg:mt-[70px] mt-12">
+                    <div class="group overflow-hidden bg-[#E7E7FD] rounded-R_20 lg:w-auto w-full">
+                        <img class="w-full transition ease-in-out duration-700 group-hover:transition group-hover:ease-in-out group-hover:duration-700 group-hover:scale-105" src="assets/img/services/services-1.png" alt="">
+                    </div>
+                    <div class="lg:w-517 w-full">
+                        <h4 class="text-primaryColor lg:text-44xl text-[32px] leading-42 lg:leading-58 font-Gilroy font-bold">Crypto to INR Swap</h4>
+                        <p class="text-primaryColor font-Gilroy font-normal lg:text-lg text-base leading-7 lg:leading-8 pt-4">Easily convert your USDC, USDT, and other supported crypto assets to Indian Rupees instantly.</p>
+                        
+                        <ul class="list-disc ml-5 mt-6">
+                            <li class="font-Gilroy font-semibold text-lg leading-6 tracking-[-2%] text-primaryColor">Fast Transactions</li>
+                        </ul>
+                        <p class="pl-5 font-Gilroy font-normal text-base leading-7 text-primaryColor pt-3 opacity-80">Complete swaps within minutes.</p>
+                        
+                        <ul class="list-disc ml-5 mt-4">
+                            <li class="font-Gilroy font-semibold text-lg leading-6 tracking-[-2%] text-primaryColor">Competitive Rates</li>
+                        </ul>
+                        <p class="pl-5 font-Gilroy font-normal text-base leading-7 text-primaryColor pt-3 opacity-80">Enjoy the best exchange rates in the market.</p>
+                        
+                        <ul class="list-disc ml-5 mt-6">
+                            <li class="font-Gilroy font-semibold text-lg leading-6 tracking-[-2%] text-primaryColor">Low Fees</li>
+                        </ul>
+                        <p class="pl-5 font-Gilroy font-normal text-base leading-7 text-primaryColor pt-3 opacity-80">Minimal transaction fees ensure you get the most out of your swaps.</p>
+                        
+                        <ul class="list-disc ml-5 mt-4">
+                            <li class="font-Gilroy font-semibold text-lg leading-6 tracking-[-2%] text-primaryColor">Use Cases:
+                                <ul class="mt-3">
+                                    <li class="font-Gilroy font-normal text-base leading-7 text-primaryColor opacity-80">Withdraw earnings from crypto trading to your bank account.</li>
+                                    <li class="font-Gilroy font-normal text-base leading-7 text-primaryColor opacity-80">Convert crypto assets for everyday purchases in INR.</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>  
+                
+                <div class="flex lg:flex-row flex-col-reverse justify-between lg:items-center lg:gap-[206px] gap-10 lg:mt-[100px] mt-12">
+                    <div class="lg:w-517 w-full">
+                        <h4 class="text-primaryColor lg:text-44xl text-[32px] leading-42 lg:leading-58 font-Gilroy font-bold">Super Offramp</h4>
+                        <p class="text-primaryColor font-Gilroy font-normal lg:text-lg text-base leading-7 lg:leading-8 pt-4">Withdraw your converted INR directly to your bank account effortlessly with our super offramp.</p>
+                        
+                        <ul class="list-disc ml-5 mt-6">
+                            <li class="font-Gilroy font-semibold text-lg leading-6 tracking-[-2%] text-primaryColor">Direct Transfers</li>
+                        </ul>
+                        <p class="pl-5 font-Gilroy font-normal text-base leading-7 text-primaryColor pt-3 opacity-80">Receive funds directly in your bank account without delays.</p>
+                        
+                        <ul class="list-disc ml-5 mt-4">
+                            <li class="font-Gilroy font-semibold text-lg leading-6 tracking-[-2%] text-primaryColor">Secure Processing</li>
+                        </ul>
+                        <p class="pl-5 font-Gilroy font-normal text-base leading-7 text-primaryColor pt-3 opacity-80">All transactions are secured and compliant with financial regulations.</p>
+                        
+                        <ul class="list-disc ml-5 mt-4">
+                            <li class="font-Gilroy font-semibold text-lg leading-6 tracking-[-2%] text-primaryColor">Use Cases:
+                                <ul class="mt-3">
+                                    <li class="font-Gilroy font-normal text-base leading-7 text-primaryColor opacity-80">Access your funds quickly during market opportunities.</li>
+                                    <li class="font-Gilroy font-normal text-base leading-7 text-primaryColor opacity-80">Manage your finances by converting crypto to fiat seamlessly.</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="group overflow-hidden bg-[#E7E7FD] rounded-R_20">
+                        <img class="w-full transition ease-in-out duration-700 group-hover:transition group-hover:ease-in-out group-hover:duration-700 group-hover:scale-105" src="assets/img/services/services-2.png" alt="">
+                    </div>
+                </div> 
+    
+                <div class="flex lg:flex-row flex-col justify-between lg:items-center lg:gap-[206px] gap-10 lg:mt-[100px] mt-12">
+                    <div class="group overflow-hidden bg-[#E7E7FD] rounded-R_20">
+                        <img class="w-full transition ease-in-out duration-700 group-hover:transition group-hover:ease-in-out group-hover:duration-700 group-hover:scale-105" src="assets/img/services/services-3.png" alt="">
+                    </div>
+                    <div class="lg:w-517 w-full">
+                        <h4 class="text-primaryColor lg:text-44xl text-[32px] leading-42 lg:leading-58 font-Gilroy font-bold">Web3 Wallet</h4>
+                        <p class="text-primaryColor font-Gilroy font-normal lg:text-lg text-base leading-7 lg:leading-8 pt-4">Manage your crypto assets with our intuitive and secure Web3 wallet, available for download now.</p>
+                        
+                        <ul class="list-disc ml-5 mt-6">
+                            <li class="font-Gilroy font-semibold text-lg leading-6 tracking-[-2%] text-primaryColor">User-Friendly Interface</li>
+                        </ul>
+                        <p class="pl-5 font-Gilroy font-normal text-base leading-7 text-primaryColor pt-3 opacity-80">Navigate your assets with ease.</p>
+                        
+                        <ul class="list-disc ml-5 mt-4">
+                            <li class="font-Gilroy font-semibold text-lg leading-6 tracking-[-2%] text-primaryColor">Secure Storage</li>
+                        </ul>
+                        <p class="pl-5 font-Gilroy font-normal text-base leading-7 text-primaryColor pt-3 opacity-80">All transactions are secured and compliant with financial regulations.</p>
+                        
+                        <ul class="list-disc ml-5 mt-6">
+                            <li class="font-Gilroy font-semibold text-lg leading-6 tracking-[-2%] text-primaryColor">Integrated Swaps</li>
+                        </ul>
+                        <p class="pl-5 font-Gilroy font-normal text-base leading-7 text-primaryColor pt-3 opacity-80">Perform swaps directly from your wallet.</p>
+                    </div>
+                </div> 
+                
+                <div class="flex lg:flex-row flex-col-reverse justify-between lg:items-center lg:gap-[206px] gap-10 lg:mt-[100px] mt-12">
+                    <div class="lg:w-517 w-full">
+                        <h4 class="text-primaryColor lg:text-44xl text-[32px] leading-42 lg:leading-58 font-Gilroy font-bold">Dex Platform</h4>
+                        <p class="text-primaryColor font-Gilroy font-normal lg:text-lg text-base leading-7 lg:leading-8 pt-4">Trade a wide range of crypto assets with confidence on our secure and reliable dex platform.</p>
+                        
+                        <ul class="list-disc ml-5 mt-6">
+                            <li class="font-Gilroy font-semibold text-lg leading-6 tracking-[-2%] text-primaryColor">Diverse Asset Support</li>
+                        </ul>
+                        <p class="pl-5 font-Gilroy font-normal text-base leading-7 text-primaryColor pt-3 opacity-80">Access a variety of cryptocurrencies for trading.</p>
+                        
+                        <ul class="list-disc ml-5 mt-4">
+                            <li class="font-Gilroy font-semibold text-lg leading-6 tracking-[-2%] text-primaryColor">Advanced Trading Tools</li>
+                        </ul>
+                        <p class="pl-5 font-Gilroy font-normal text-base leading-7 text-primaryColor pt-3 opacity-80">Utilize charts, indicators, and other tools to make informed trading decisions.</p>
+                        
+                        <ul class="list-disc ml-5 mt-6">
+                            <li class="font-Gilroy font-semibold text-lg leading-6 tracking-[-2%] text-primaryColor">24/7 Support</li>
+                        </ul>
+                        <p class="pl-5 font-Gilroy font-normal text-base leading-7 text-primaryColor pt-3 opacity-80">Our support team is available around the clock to assist you.</p>
+                    </div>
+                    <div class="group overflow-hidden bg-[#E7E7FD] rounded-R_20">
+                        <img class="w-full transition ease-in-out duration-700 group-hover:transition group-hover:ease-in-out group-hover:duration-700 group-hover:scale-105" src="assets/img/services/services-4.png" alt="">
+                    </div>
+                </div>
+    
+                <div class="flex lg:flex-row flex-col justify-between lg:items-center lg:gap-[206px] gap-10 lg:mt-[100px] mt-12">
+                    <div class="group overflow-hidden bg-[#E7E7FD] rounded-R_20">
+                        <img class="w-full transition ease-in-out duration-700 group-hover:transition group-hover:ease-in-out group-hover:duration-700 group-hover:scale-105" src="assets/img/services/services-2.png" alt="">
+                    </div>
+                    <div class="lg:w-517 w-full">
+                        <h4 class="text-primaryColor lg:text-44xl text-[32px] leading-42 lg:leading-58 font-Gilroy font-bold">Governance Voting</h4>
+                        <p class="text-primaryColor font-Gilroy font-normal lg:text-lg text-base leading-7 lg:leading-8 pt-4">Participate in decision-making processes to shape the future of kXBT</p>
+                        
+                        <ul class="list-disc ml-5 mt-6">
+                            <li class="font-Gilroy font-semibold text-lg leading-6 tracking-[-2%] text-primaryColor">Bug Bounties</li>
+                        </ul>
+                        <p class="pl-5 font-Gilroy font-normal text-base leading-7 text-primaryColor pt-3 opacity-80">Earn rewards by helping us identify and fix vulnerabilities.</p>
+                        
+                        <ul class="list-disc ml-5 mt-4">
+                            <li class="font-Gilroy font-semibold text-lg leading-6 tracking-[-2%] text-primaryColor">Ambassador Programs:</li>
+                        </ul>
+                        <p class="pl-5 font-Gilroy font-normal text-base leading-7 text-primaryColor pt-3 opacity-80">Join our ambassador program to promote kXBT and earn exclusive benefits.</p>
+                    </div>
+                </div> 
+                <div class="lg:block hidden absolute top-[8%] left-0 h-[2300px] -z-10 w-full bg-no-repeat bg-center" style="background-image: url('assets/img/timeline.png');">
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Services Area End Here -->
+
+    <!-- Promo Area Start Here -->
+    <section class="lg:mt-[120px] mt-10 xl:w-[1440px] w-auto mx-auto bg-cover bg-center bg-no-repeat relative z-40" style="background-image: url('assets/img/banner.png');">
+        <div class="container">
+            <div class="lg:py-[103px] md:py-10 py-14">
+                <h4 class="lg:w-595 w-full mx-auto text-center font-Gilroy font-black md:text-70xl text-40xl leading-50 md:leading-80 text-secondaryColor">Download <span class="text-btnBg">Kxbt</span> Wallet Today</h4>
+                <div class="mx-auto md:w-[262px] w-full mt-6">
+                    <a href="#" onclick="event.preventDefault()"  class="flex items-center justify-center gap-2 bg-btnBg py-[18px] px-7 rounded-R_32 font-Gilroy font-semibold text-lg leading-6 text-primaryColor hover:bg-[#D6FB60] hover:transition hover:ease-in-out hover:duration-500 transition ease-in-out duration-500">
+                        Download Wallet
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M4.00008 16.5623V19.5571H20.0001V16.5623" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M12.0003 2.56204V15.8955" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M17.4171 10.4788L12.0004 15.8955L6.58366 10.4788" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                </div>
+                
+            </div>
+        </div>
+        <div class="absolute lg:w-[735px] w-full h-full top-0 left-0 bg-no-repeat bg-left -z-10" style="background-image: url('assets/img/promo-bg_1.svg');"></div>
+        <div class="absolute lg:w-[735px] w-full h-full top-0 right-0 bg-no-repeat bg-right -z-10" style="background-image: url('assets/img/promo-bg_2.svg');"></div>
+    </section>
+    <!-- Promo Area End Here -->
+
+    <!-- Footer Area Start Here -->
+    <footer class="lg:my-20 my-10">
+        <div class="container">
+            <div class="flex lg:flex-row flex-col justify-between items-start lg:gap-y-0 gap-y-10">
+                <div>
+                    <a href="index.html">
+                        <img src="assets/img/logo.svg" alt="">
+                    </a>
+                    <p class="pt-4 font-Gilroy font-normal text-base leading-7 text-primaryColor text-opacity-80">&copy; 2025 kxbt.</p>
+                    <div class="mt-4 flex gap-2.5">
+                        <a href="#" class="w-[50px] h-[50px] rounded-full bg-primaryColor flex items-center justify-center hover:bg-[#49494E] hover:transition hover:ease-in-out hover:duration-500 transition ease-in-out duration-500">
+                            <svg width="20" height="21" viewBox="0 0 20 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <g clip-path="url(#clip0_1_518)">
+                                <path d="M0 10.4215C0 8.56601 0.44668 6.85378 1.34 5.28478C2.23334 3.71578 3.44668 2.47424 4.98 1.56013C6.51334 0.646012 8.18668 0.188965 10 0.188965C11.8133 0.188965 13.4867 0.646012 15.02 1.56013C16.5533 2.47424 17.7667 3.71578 18.66 5.28478C19.5533 6.85378 20 8.56601 20 10.4215C20 12.277 19.5533 13.9893 18.66 15.5583C17.7667 17.1273 16.5533 18.3688 15.02 19.2829C13.4867 20.197 11.8133 20.6541 10 20.6541C8.18668 20.6541 6.51334 20.197 4.98 19.2829C3.44668 18.3688 2.23334 17.1273 1.34 15.5583C0.44668 13.9893 0 12.277 0 10.4215ZM1.66 10.4215C1.66 12.5499 2.36 14.4259 3.76 16.0494C4.4 14.7669 5.41334 13.5459 6.8 12.3862C8.18668 11.2265 9.54 10.4966 10.86 10.1964C10.66 9.71889 10.4667 9.28913 10.28 8.9071C7.98668 9.6575 5.50668 10.0327 2.84 10.0327C2.32 10.0327 1.93334 10.0259 1.68 10.0122C1.68 10.0668 1.67668 10.135 1.67 10.2169C1.66334 10.2987 1.66 10.3669 1.66 10.4215ZM1.92 8.31362C2.21334 8.3409 2.64668 8.35455 3.22 8.35455C5.44668 8.35455 7.56 8.04757 9.56 7.43362C8.54668 5.59176 7.43334 4.05687 6.22 2.82896C5.16668 3.37471 4.26334 4.13192 3.51 5.10059C2.75668 6.06927 2.22668 7.14029 1.92 8.31362ZM4.9 17.1545C6.40668 18.3552 8.10668 18.9555 10 18.9555C10.9867 18.9555 11.9667 18.7645 12.94 18.3825C12.6733 16.0494 12.1533 13.7915 11.38 11.6085C10.1533 11.8814 8.91668 12.5704 7.67 13.6755C6.42334 14.7806 5.5 15.9403 4.9 17.1545ZM7.96 2.17408C9.13334 3.41564 10.22 4.96415 11.22 6.81966C13.0333 6.04199 14.4 5.05285 15.32 3.85222C13.7733 2.54245 12 1.88757 10 1.88757C9.32 1.88757 8.64 1.98308 7.96 2.17408ZM11.94 8.27269C12.14 8.70927 12.3667 9.26183 12.62 9.93036C13.6067 9.83485 14.68 9.7871 15.84 9.7871C16.6667 9.7871 17.4867 9.80757 18.3 9.8485C18.1933 7.99299 17.54 6.34215 16.34 4.89594C15.4733 6.21936 14.0067 7.34494 11.94 8.27269ZM13.12 11.3629C13.8 13.3822 14.26 15.4559 14.5 17.5843C15.5533 16.8885 16.4133 15.9949 17.08 14.9034C17.7467 13.8119 18.1467 12.6318 18.28 11.3629C17.3067 11.2947 16.42 11.2606 15.62 11.2606C14.8867 11.2606 14.0533 11.2947 13.12 11.3629Z" fill="white"/>
+                                </g>
+                                <defs>
+                                <clipPath id="clip0_1_518">
+                                <rect width="20" height="20.4651" fill="white" transform="translate(0 0.188965)"/>
+                                </clipPath>
+                                </defs>
+                            </svg>
+                        </a>
+
+                        <a href="#" class="w-[50px] h-[50px] rounded-full bg-primaryColor flex items-center justify-center hover:bg-[#49494E] hover:transition hover:ease-in-out hover:duration-500 transition ease-in-out duration-500">
+                            <svg width="20" height="21" viewBox="0 0 20 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <g clip-path="url(#clip0_1_522)">
+                                <path d="M10.0001 20.6541C15.5229 20.6541 20.0001 16.0728 20.0001 10.4215C20.0001 4.77024 15.5229 0.188965 10.0001 0.188965C4.47721 0.188965 6.10352e-05 4.77024 6.10352e-05 10.4215C6.10352e-05 16.0728 4.47721 20.6541 10.0001 20.6541Z" fill="white"/>
+                                <path d="M13.2512 3.32959H11.0359C9.7213 3.32959 8.2591 3.89535 8.2591 5.84524C8.26551 6.52465 8.2591 7.17533 8.2591 7.90763H6.73828V10.384H8.30616V17.513H11.1872V10.3369H13.0888L13.2609 7.90068H11.1376C11.1376 7.90068 11.1423 6.81693 11.1376 6.5022C11.1376 5.73165 11.9211 5.77578 11.9683 5.77578C12.3411 5.77578 13.0661 5.77689 13.2522 5.77578V3.32959H13.2512Z" fill="#020202"/>
+                                </g>
+                                <defs>
+                                <clipPath id="clip0_1_522">
+                                <rect width="20" height="20.4651" fill="white" transform="translate(0 0.188965)"/>
+                                </clipPath>
+                                </defs>
+                            </svg>
+                        </a>
+
+                        <a href="#" class="w-[50px] h-[50px] rounded-full bg-primaryColor flex items-center justify-center hover:bg-[#49494E] hover:transition hover:ease-in-out hover:duration-500 transition ease-in-out duration-500">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M10 0.188965C4.47788 0.188965 0 4.68421 0 10.2295C0 14.6658 2.86531 18.4294 6.83866 19.7571C7.33841 19.85 7.52193 19.5393 7.52193 19.2741C7.52193 19.0347 7.5126 18.2437 7.50836 17.4047C4.72626 18.0121 4.13923 16.22 4.13923 16.22C3.68434 15.0595 3.02891 14.7509 3.02891 14.7509C2.12165 14.1277 3.0973 14.1405 3.0973 14.1405C4.1015 14.2114 4.63027 15.1752 4.63027 15.1752C5.52216 16.7102 6.96964 16.2664 7.54028 16.0099C7.63 15.3609 7.88921 14.918 8.17516 14.6673C5.95406 14.4134 3.61909 13.5524 3.61909 9.70518C3.61909 8.60902 4.00974 7.71328 4.64948 7.01015C4.54564 6.75722 4.20338 5.73603 4.74634 4.35301C4.74634 4.35301 5.58608 4.08314 7.49707 5.38222C8.29469 5.15969 9.15019 5.04818 10 5.0444C10.8499 5.04818 11.706 5.15969 12.5052 5.38222C14.4139 4.08314 15.2525 4.35301 15.2525 4.35301C15.7968 5.73603 15.4544 6.75722 15.3505 7.01015C15.9917 7.71328 16.3797 8.60894 16.3797 9.70518C16.3797 13.5616 14.0403 14.4108 11.8135 14.6593C12.1722 14.9709 12.4918 15.582 12.4918 16.5186C12.4918 17.8621 12.4802 18.9433 12.4802 19.2741C12.4802 19.5413 12.6602 19.8544 13.1671 19.7558C17.1383 18.4266 20 14.6643 20 10.2295C20 4.68421 15.5227 0.188965 10 0.188965Z" fill="white"/>
+                                <path d="M3.7444 14.492C3.72244 14.5419 3.64417 14.5568 3.57303 14.5227C3.50049 14.4899 3.4597 14.4219 3.48323 14.3718C3.5048 14.3204 3.58307 14.3061 3.65546 14.3406C3.72817 14.3733 3.76958 14.442 3.7444 14.492ZM4.2363 14.9327C4.18862 14.9771 4.09537 14.9565 4.03208 14.8863C3.96667 14.8163 3.95443 14.7228 4.00282 14.6776C4.052 14.6333 4.14243 14.654 4.20799 14.7241C4.2734 14.7949 4.28611 14.8879 4.23623 14.9328M4.57378 15.4965C4.51245 15.5393 4.41222 15.4992 4.35034 15.4099C4.28909 15.3207 4.28909 15.2136 4.35167 15.1707C4.41379 15.1278 4.51245 15.1663 4.57519 15.2549C4.63637 15.3457 4.63637 15.4528 4.5737 15.4966M5.14443 16.1496C5.08961 16.2102 4.97291 16.194 4.88742 16.1111C4.80005 16.0302 4.77566 15.9153 4.83064 15.8546C4.88609 15.7938 5.00349 15.8109 5.08961 15.893C5.17643 15.9738 5.20286 16.0896 5.14443 16.1496ZM5.88197 16.3701C5.85789 16.4487 5.74543 16.4844 5.63218 16.451C5.51908 16.4166 5.44505 16.3245 5.46787 16.245C5.4914 16.1659 5.60433 16.1286 5.71845 16.1644C5.83139 16.1986 5.9055 16.2901 5.88197 16.3701ZM6.72147 16.4635C6.72429 16.5464 6.62822 16.615 6.50932 16.6165C6.38972 16.6191 6.29302 16.5521 6.29176 16.4707C6.29176 16.3871 6.38564 16.319 6.50517 16.3171C6.62406 16.3147 6.72147 16.3812 6.72147 16.4635ZM7.54607 16.4318C7.56034 16.5126 7.47768 16.5956 7.35965 16.6176C7.24357 16.6389 7.13612 16.5891 7.1213 16.509C7.10687 16.4261 7.1911 16.3432 7.30694 16.3217C7.42521 16.3011 7.53101 16.3497 7.54607 16.4318Z" fill="white"/>
+                            </svg>
+                        </a>
+
+                        <a href="#" class="w-[50px] h-[50px] rounded-full bg-primaryColor flex items-center justify-center hover:bg-[#49494E] hover:transition hover:ease-in-out hover:duration-500 transition ease-in-out duration-500">
+                            
+                            <svg width="20" height="21" viewBox="0 0 20 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <g clip-path="url(#clip0_1_532)">
+                                <path d="M6.51567 10.189C6.51567 8.34809 7.97369 6.85537 9.77273 6.85537C11.5718 6.85537 13.0306 8.34809 13.0306 10.189C13.0306 12.0298 11.5718 13.5226 9.77273 13.5226C7.97369 13.5226 6.51567 12.0298 6.51567 10.189ZM4.75455 10.189C4.75455 13.025 7.00118 15.3238 9.77273 15.3238C12.5443 15.3238 14.7909 13.025 14.7909 10.189C14.7909 7.35297 12.5443 5.05409 9.77273 5.05409C7.00118 5.05409 4.75455 7.35297 4.75455 10.189ZM13.8168 4.85048C13.8167 5.08782 13.8854 5.31986 14.0142 5.51725C14.143 5.71464 14.3261 5.86852 14.5403 5.95944C14.7546 6.05035 14.9904 6.07421 15.2179 6.028C15.4454 5.98179 15.6544 5.86759 15.8185 5.69983C15.9826 5.53208 16.0943 5.3183 16.1397 5.08554C16.185 4.85279 16.1619 4.6115 16.0732 4.39219C15.9845 4.17288 15.8343 3.9854 15.6415 3.85347C15.4487 3.72153 15.222 3.65106 14.99 3.65096H14.9896C14.6787 3.65111 14.3805 3.77752 14.1606 4.00243C13.9408 4.22734 13.8171 4.53235 13.8168 4.85048ZM5.82455 18.3287C4.87174 18.2843 4.35387 18.1219 4.00971 17.9847C3.55344 17.803 3.22789 17.5865 2.88561 17.2367C2.54333 16.887 2.33146 16.5542 2.15461 16.0873C2.02045 15.7353 1.86174 15.2052 1.81843 14.2302C1.77105 13.1762 1.76159 12.8595 1.76159 10.189C1.76159 7.51857 1.77183 7.20281 1.81843 6.14784C1.86182 5.17288 2.0217 4.64385 2.15461 4.2908C2.33224 3.82392 2.5438 3.49081 2.88561 3.14057C3.22742 2.79033 3.55266 2.57352 4.00971 2.39257C4.35371 2.25529 4.87174 2.09288 5.82455 2.04856C6.85467 2.00008 7.16411 1.9904 9.77273 1.9904C12.3813 1.9904 12.6911 2.00088 13.7221 2.04856C14.6749 2.09296 15.1919 2.25657 15.5369 2.39257C15.9932 2.57352 16.3187 2.79081 16.661 3.14057C17.0033 3.49033 17.2144 3.82392 17.392 4.2908C17.5262 4.64281 17.6849 5.17288 17.7282 6.14784C17.7756 7.20281 17.785 7.51857 17.785 10.189C17.785 12.8595 17.7756 13.1753 17.7282 14.2302C17.6848 15.2052 17.5253 15.7351 17.392 16.0873C17.2144 16.5542 17.0028 16.8873 16.661 17.2367C16.3192 17.5862 15.9932 17.803 15.5369 17.9847C15.1929 18.122 14.6749 18.2844 13.7221 18.3287C12.692 18.3772 12.3825 18.3869 9.77273 18.3869C7.16294 18.3869 6.85436 18.3772 5.82455 18.3287ZM5.74363 0.249525C4.70326 0.298005 3.99235 0.466805 3.37151 0.714005C2.72855 0.969285 2.18424 1.31176 1.64033 1.86744C1.09642 2.42313 0.762585 2.98096 0.513107 3.63889C0.271525 4.27456 0.106562 5.00161 0.0591836 6.06617C0.0110236 7.13241 0 7.47329 0 10.189C0 12.9046 0.0110236 13.2455 0.0591836 14.3118C0.106562 15.3764 0.271525 16.1034 0.513107 16.739C0.762585 17.3966 1.0965 17.955 1.64033 18.5105C2.18417 19.0659 2.72855 19.4079 3.37151 19.6639C3.99353 19.9111 4.70326 20.0799 5.74363 20.1284C6.78618 20.1769 7.11877 20.189 9.77273 20.189C12.4267 20.189 12.7598 20.1777 13.8018 20.1284C14.8423 20.0799 15.5527 19.9111 16.1739 19.6639C16.8165 19.4079 17.3612 19.0662 17.9051 18.5105C18.449 17.9548 18.7822 17.3966 19.0323 16.739C19.2739 16.1034 19.4397 15.3763 19.4863 14.3118C19.5336 13.2447 19.5447 12.9046 19.5447 10.189C19.5447 7.47329 19.5336 7.13241 19.4863 6.06617C19.4389 5.00153 19.2739 4.27417 19.0323 3.63889C18.7822 2.98136 18.4482 2.42401 17.9051 1.86744C17.3621 1.31088 16.8165 0.969285 16.1747 0.714005C15.5527 0.466805 14.8422 0.297205 13.8026 0.249525C12.7606 0.201045 12.4275 0.188965 9.77351 0.188965C7.11955 0.188965 6.78618 0.200245 5.74363 0.249525Z" fill="white"/>
+                                <path d="M6.51567 10.189C6.51567 8.34809 7.97369 6.85537 9.77273 6.85537C11.5718 6.85537 13.0306 8.34809 13.0306 10.189C13.0306 12.0298 11.5718 13.5226 9.77273 13.5226C7.97369 13.5226 6.51567 12.0298 6.51567 10.189ZM4.75455 10.189C4.75455 13.025 7.00118 15.3238 9.77273 15.3238C12.5443 15.3238 14.7909 13.025 14.7909 10.189C14.7909 7.35297 12.5443 5.05409 9.77273 5.05409C7.00118 5.05409 4.75455 7.35297 4.75455 10.189ZM13.8168 4.85048C13.8167 5.08782 13.8854 5.31986 14.0142 5.51725C14.143 5.71464 14.3261 5.86852 14.5403 5.95944C14.7546 6.05035 14.9904 6.07421 15.2179 6.028C15.4454 5.98179 15.6544 5.86759 15.8185 5.69983C15.9826 5.53208 16.0943 5.3183 16.1397 5.08554C16.185 4.85279 16.1619 4.6115 16.0732 4.39219C15.9845 4.17288 15.8343 3.9854 15.6415 3.85347C15.4487 3.72153 15.222 3.65106 14.99 3.65096H14.9896C14.6787 3.65111 14.3805 3.77752 14.1606 4.00243C13.9408 4.22734 13.8171 4.53235 13.8168 4.85048ZM5.82455 18.3287C4.87174 18.2843 4.35387 18.1219 4.00971 17.9847C3.55344 17.803 3.22789 17.5865 2.88561 17.2367C2.54333 16.887 2.33146 16.5542 2.15461 16.0873C2.02045 15.7353 1.86174 15.2052 1.81843 14.2302C1.77105 13.1762 1.76159 12.8595 1.76159 10.189C1.76159 7.51857 1.77183 7.20281 1.81843 6.14784C1.86182 5.17288 2.0217 4.64385 2.15461 4.2908C2.33224 3.82392 2.5438 3.49081 2.88561 3.14057C3.22742 2.79033 3.55266 2.57352 4.00971 2.39257C4.35371 2.25529 4.87174 2.09288 5.82455 2.04856C6.85467 2.00008 7.16411 1.9904 9.77273 1.9904C12.3813 1.9904 12.6911 2.00088 13.7221 2.04856C14.6749 2.09296 15.1919 2.25657 15.5369 2.39257C15.9932 2.57352 16.3187 2.79081 16.661 3.14057C17.0033 3.49033 17.2144 3.82392 17.392 4.2908C17.5262 4.64281 17.6849 5.17288 17.7282 6.14784C17.7756 7.20281 17.785 7.51857 17.785 10.189C17.785 12.8595 17.7756 13.1753 17.7282 14.2302C17.6848 15.2052 17.5253 15.7351 17.392 16.0873C17.2144 16.5542 17.0028 16.8873 16.661 17.2367C16.3192 17.5862 15.9932 17.803 15.5369 17.9847C15.1929 18.122 14.6749 18.2844 13.7221 18.3287C12.692 18.3772 12.3825 18.3869 9.77273 18.3869C7.16294 18.3869 6.85436 18.3772 5.82455 18.3287ZM5.74363 0.249525C4.70326 0.298005 3.99235 0.466805 3.37151 0.714005C2.72855 0.969285 2.18424 1.31176 1.64033 1.86744C1.09642 2.42313 0.762585 2.98096 0.513107 3.63889C0.271525 4.27456 0.106562 5.00161 0.0591836 6.06617C0.0110236 7.13241 0 7.47329 0 10.189C0 12.9046 0.0110236 13.2455 0.0591836 14.3118C0.106562 15.3764 0.271525 16.1034 0.513107 16.739C0.762585 17.3966 1.0965 17.955 1.64033 18.5105C2.18417 19.0659 2.72855 19.4079 3.37151 19.6639C3.99353 19.9111 4.70326 20.0799 5.74363 20.1284C6.78618 20.1769 7.11877 20.189 9.77273 20.189C12.4267 20.189 12.7598 20.1777 13.8018 20.1284C14.8423 20.0799 15.5527 19.9111 16.1739 19.6639C16.8165 19.4079 17.3612 19.0662 17.9051 18.5105C18.449 17.9548 18.7822 17.3966 19.0323 16.739C19.2739 16.1034 19.4397 15.3763 19.4863 14.3118C19.5336 13.2447 19.5447 12.9046 19.5447 10.189C19.5447 7.47329 19.5336 7.13241 19.4863 6.06617C19.4389 5.00153 19.2739 4.27417 19.0323 3.63889C18.7822 2.98136 18.4482 2.42401 17.9051 1.86744C17.3621 1.31088 16.8165 0.969285 16.1747 0.714005C15.5527 0.466805 14.8422 0.297205 13.8026 0.249525C12.7606 0.201045 12.4275 0.188965 9.77351 0.188965C7.11955 0.188965 6.78618 0.200245 5.74363 0.249525Z" fill="white"/>
+                                </g>
+                                <defs>
+                                <clipPath id="clip0_1_532">
+                                <rect width="19.5455" height="20" fill="white" transform="translate(0 0.188965)"/>
+                                </clipPath>
+                                </defs>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="flex md:flex-row flex-col justify-between items-start md:gap-[159px] gap-10">
+                    <div>
+                        <ul>
+                            <li><a href="#" onclick="event.preventDefault()" class="font-Gilroy font-normal text-lg leading-6 -tracking-[2%] text-primaryColor hover:underline  hover:underline-offset-[3px] transition ease-in-out duration-500 hover:transition hover:ease-in-out hover:duration-500">About Us</a></li>
+                            <li class="pt-4"><a href="#" onclick="event.preventDefault()" class="font-Gilroy font-normal text-lg leading-6 -tracking-[2%] text-primaryColor hover:underline  hover:underline-offset-[3px] transition ease-in-out duration-500 hover:transition hover:ease-in-out hover:duration-500">Download Wallet</a></li>
+                            <li class="pt-4"><a href="#" onclick="event.preventDefault()" class="font-Gilroy font-normal text-lg leading-6 -tracking-[2%] text-primaryColor hover:underline  hover:underline-offset-[3px] transition ease-in-out duration-500 hover:transition hover:ease-in-out hover:duration-500">Technology</a></li>
+                            <li class="pt-4"><a href="#" onclick="event.preventDefault()" class="font-Gilroy font-normal text-lg leading-6 -tracking-[2%] text-primaryColor hover:underline  hover:underline-offset-[3px] transition ease-in-out duration-500 hover:transition hover:ease-in-out hover:duration-500">Our Story</a></li>
+                            <li class="pt-4"><a href="#" onclick="event.preventDefault()" class="font-Gilroy font-normal text-lg leading-6 -tracking-[2%] text-primaryColor hover:underline  hover:underline-offset-[3px] transition ease-in-out duration-500 hover:transition hover:ease-in-out hover:duration-500">Key Features</a></li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <ul>
+                            <li><a href="#" onclick="event.preventDefault()" class="font-Gilroy font-normal text-lg leading-6 -tracking-[2%] text-primaryColor hover:underline hover:underline-offset-[3px] transition ease-in-out duration-500 hover:transition hover:ease-in-out hover:duration-500">Services</a></li>
+                            <li class="pt-4"><a href="#" onclick="event.preventDefault()" class="font-Gilroy font-normal text-lg leading-6 -tracking-[2%] text-primaryColor hover:underline hover:underline-offset-[3px] transition ease-in-out duration-500 hover:transition hover:ease-in-out hover:duration-500">Swap</a></li>
+                            <li class="pt-4"><a href="#" onclick="event.preventDefault()" class="font-Gilroy font-normal text-lg leading-6 -tracking-[2%] text-primaryColor hover:underline hover:underline-offset-[3px] transition ease-in-out duration-500 hover:transition hover:ease-in-out hover:duration-500">offramp</a></li>
+                            <li class="pt-4"><a href="#" onclick="event.preventDefault()" class="font-Gilroy font-normal text-lg leading-6 -tracking-[2%] text-primaryColor hover:underline hover:underline-offset-[3px] transition ease-in-out duration-500 hover:transition hover:ease-in-out hover:duration-500">Wallet</a></li>
+                            <li class="pt-4"><a href="#" onclick="event.preventDefault()" class="font-Gilroy font-normal text-lg leading-6 -tracking-[2%] text-primaryColor hover:underline hover:underline-offset-[3px] transition ease-in-out duration-500 hover:transition hover:ease-in-out hover:duration-500">Exchange</a></li>
+                            <li class="pt-4"><a href="#" onclick="event.preventDefault()" class="font-Gilroy font-normal text-lg leading-6 -tracking-[2%] text-primaryColor hover:underline hover:underline-offset-[3px] transition ease-in-out duration-500 hover:transition hover:ease-in-out hover:duration-500">Voting</a></li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <ul>
+                            <li><a href="#" onclick="event.preventDefault()" class="font-Gilroy font-normal text-lg leading-6 -tracking-[2%] text-primaryColor hover:underline hover:underline-offset-[3px] transition ease-in-out duration-500 hover:transition hover:ease-in-out hover:duration-500">Company</a></li>
+                            <li class="pt-4"><a href="#" onclick="event.preventDefault()" class="font-Gilroy font-normal text-lg leading-6 -tracking-[2%] text-primaryColor hover:underline hover:underline-offset-[3px] transition ease-in-out duration-500 hover:transition hover:ease-in-out hover:duration-500">Home</a></li>
+                            <li class="pt-4"><a href="#" onclick="event.preventDefault()" class="font-Gilroy font-normal text-lg leading-6 -tracking-[2%] text-primaryColor hover:underline hover:underline-offset-[3px] transition ease-in-out duration-500 hover:transition hover:ease-in-out hover:duration-500">About us</a></li>
+                            <li class="pt-4"><a href="#" onclick="event.preventDefault()" class="font-Gilroy font-normal text-lg leading-6 -tracking-[2%] text-primaryColor hover:underline hover:underline-offset-[3px] transition ease-in-out duration-500 hover:transition hover:ease-in-out hover:duration-500">Contact us</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Footer Area End Here -->
+
+    <script src="assets/js/menu.js"></script>
+
+</body>
+</html>

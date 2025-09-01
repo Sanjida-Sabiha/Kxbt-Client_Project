@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* custom font setup */
+@font-face {
+    font-family: 'Gilroy';
+    src: url('/assets/fonts/Gilroy-Regular.ttf') format('OpenType');
+    font-weight: 400;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'Gilroy';
+    src: url('/assets/fonts/Gilroy-Medium.ttf') format('opentype');
+    font-weight: 500;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'Gilroy';
+    src: url('/assets/fonts/Gilroy-SemiBold.ttf') format('opentype');
+    font-weight: 600;
+    font-style: normal;
+  } 
+  @font-face {
+      font-family: 'Gilroy';
+      src: url('/assets/fonts/Gilroy-Bold.ttf') format('opentype');
+      font-weight: 700;
+      font-style: normal;
+    } 
+
+    .gradient-border {
+      border: 2px dashed;
+      border-image-source: linear-gradient(180deg, #8097E8 0%, #234EE7 100%);
+      border-image-slice: 1;
+    }
+    

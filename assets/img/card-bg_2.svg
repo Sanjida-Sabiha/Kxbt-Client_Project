@@ -1,0 +1,24 @@
+<svg width="444" height="478" viewBox="0 0 444 478" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M16.6904 10.342H917.993" stroke="black" stroke-width="0.819898"/>
+<path d="M16.6904 74.7207H917.993" stroke="black" stroke-width="0.819898"/>
+<path d="M16.6904 139.1H917.993" stroke="black" stroke-width="0.819898"/>
+<path d="M16.6904 203.478H917.993" stroke="black" stroke-width="0.819898"/>
+<path d="M16.6904 267.857H917.993" stroke="black" stroke-width="0.819898"/>
+<path d="M16.6904 332.236H917.993" stroke="black" stroke-width="0.819898"/>
+<path d="M16.6904 396.615H917.993" stroke="black" stroke-width="0.819898"/>
+<path d="M16.6904 460.993H917.993" stroke="black" stroke-width="0.819898"/>
+<path d="M402.963 -440.309L402.963 460.993" stroke="black" stroke-width="0.819898"/>
+<path d="M338.584 -440.309L338.584 460.993" stroke="black" stroke-width="0.819898"/>
+<path d="M274.205 -440.309L274.205 460.993" stroke="black" stroke-width="0.819898"/>
+<path d="M209.827 -440.309L209.827 460.993" stroke="black" stroke-width="0.819898"/>
+<path d="M145.447 -440.309L145.447 460.993" stroke="black" stroke-width="0.819898"/>
+<path d="M81.0695 -440.309L81.0694 460.993" stroke="black" stroke-width="0.819898"/>
+<path d="M16.6904 -440.309L16.6904 460.993" stroke="black" stroke-width="0.819898"/>
+<rect y="-457" width="934.684" height="934.684" fill="url(#paint0_radial_1_182)"/>
+<defs>
+<radialGradient id="paint0_radial_1_182" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(467.342 10.3421) rotate(90) scale(467.342)">
+<stop stop-color="#E7E7FD" stop-opacity="0.8"/>
+<stop offset="0.924309" stop-color="#E7E7FD"/>
+</radialGradient>
+</defs>
+</svg>

@@ -1,0 +1,33 @@
+<svg width="736" height="450" viewBox="0 0 736 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_1_537)">
+<path d="M16.6904 -0.172852H917.993" stroke="white" stroke-width="0.819898"/>
+<path d="M16.6904 64.2061H917.993" stroke="white" stroke-width="0.819898"/>
+<path d="M16.6904 128.585H917.993" stroke="white" stroke-width="0.819898"/>
+<path d="M16.6904 192.963H917.993" stroke="white" stroke-width="0.819898"/>
+<path d="M16.6904 257.342H917.993" stroke="white" stroke-width="0.819898"/>
+<path d="M16.6904 321.721H917.993" stroke="white" stroke-width="0.819898"/>
+<path d="M16.6904 386.1H917.993" stroke="white" stroke-width="0.819898"/>
+<path d="M724.857 -193.309L724.857 707.994" stroke="white" stroke-width="0.819898"/>
+<path d="M660.479 -193.309L660.478 707.993" stroke="white" stroke-width="0.819898"/>
+<path d="M596.1 -193.309L596.1 707.994" stroke="white" stroke-width="0.819898"/>
+<path d="M531.721 -193.309L531.721 707.994" stroke="white" stroke-width="0.819898"/>
+<path d="M467.342 -193.309L467.342 707.994" stroke="white" stroke-width="0.819898"/>
+<path d="M402.963 -193.309L402.963 707.994" stroke="white" stroke-width="0.819898"/>
+<path d="M338.584 -193.309L338.584 707.993" stroke="white" stroke-width="0.819898"/>
+<path d="M274.205 -193.309L274.205 707.993" stroke="white" stroke-width="0.819898"/>
+<path d="M209.827 -193.309L209.827 707.993" stroke="white" stroke-width="0.819898"/>
+<path d="M145.447 -193.309L145.447 707.993" stroke="white" stroke-width="0.819898"/>
+<path d="M81.0695 -193.309L81.0694 707.994" stroke="white" stroke-width="0.819898"/>
+<path d="M16.6904 -193.309L16.6904 707.993" stroke="white" stroke-width="0.819898"/>
+<rect y="-210" width="934.684" height="934.684" fill="url(#paint0_radial_1_537)"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_1_537" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(467.342 257.342) rotate(90) scale(467.342)">
+<stop stop-opacity="0.8"/>
+<stop offset="0.924309"/>
+</radialGradient>
+<clipPath id="clip0_1_537">
+<rect width="736" height="450" fill="white"/>
+</clipPath>
+</defs>
+</svg>
